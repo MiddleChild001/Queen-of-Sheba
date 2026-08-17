@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en" class="bg-[#121212] text-white">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Queen of Sheba — Oklahoma City</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body class="transition-opacity duration-700 ease-in-out" data-page>
+  <div id="site-root" class="min-h-screen flex flex-col">
+    <header class="container mx-auto px-6 py-6 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <i class="fa-solid fa-crown text-[#FCD116] text-2xl"></i>
+        <span class="font-montserrat font-extrabold tracking-wider">QUEEN OF SHEBA</span>
+      </a>
+      <nav class="hidden md:flex gap-6 items-center text-sm font-medium">
+        <a href="index.html" class="nav-link">HOME</a>
+        <a href="menu.html" class="nav-link">MENU</a>
+        <a href="about.html" class="nav-link">ABOUT</a>
+        <a href="specialties.html" class="nav-link">SPECIALTIES</a>
+        <a href="hours-location.html" class="nav-link">HOURS & LOCATION</a>
+        <a href="contact.html" class="nav-link">CONTACT</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#" class="hidden md:inline-block bg-[#FCD116] text-black px-4 py-2 rounded-full font-bold">ORDER ONLINE</a>
+        <button class="md:hidden p-2 text-xl" id="mobile-toggle"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="relative overflow-hidden">
+        <div class="hero-bg h-[70vh] md:h-[80vh] bg-cover bg-center" style="background-image: url('../images/hero.jpg');">
+          <div class="absolute inset-0 bg-black/50"></div>
+          <div class="container mx-auto px-6 relative z-10 h-full flex flex-col justify-center">
+            <h1 class="text-4xl md:text-6xl font-montserrat font-extrabold uppercase tracking-widest">Welcome to Queen of Sheba</h1>
+            <p class="mt-4 max-w-xl text-gray-300">Oklahoma City's Authentic Ethiopian Culinary Experience — communal sharing, teff injera, and house-made spices.</p>
+            <a href="menu.html" class="mt-8 inline-flex items-center gap-3 text-sm bg-[#FCD116] text-black px-4 py-2 rounded-full">Explore Menu <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="container mx-auto px-6 py-12">
+        <h2 class="text-2xl font-bold mb-6">Featured Specialties</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="card reveal" data-category="specialties">
+            <img src="/images/logo.png" alt="Queen Of Sheba Messob" class="w-full h-48 object-cover rounded-xl">
+            <div class="p-4">
+              <h3 class="font-semibold">Queen Of Sheba Messob</h3>
+              <p class="text-sm text-gray-300 mt-2">A dazzling array of meats and vegetarian dishes arranged on a communal tray.</p>
+              <div class="mt-3 text-[#FCD116] font-bold">$25.99</div>
+            </div>
+          </article>
+          <article class="card reveal" data-category="vegetarian">
+            <img src="../images/ags_cleanup.png" alt="Vegetarian Combination" class="w-full h-48 object-cover rounded-xl">
+            <div class="p-4">
+              <h3 class="font-semibold">Vegetarian Combination</h3>
+              <p class="text-sm text-gray-300 mt-2">A colorful platter of house-made vegetarian stews and sides (#2 most-ordered).</p>
+              <div class="mt-3 text-[#FCD116] font-bold">$21.99</div>
+            </div>
+          </article>
+          <article class="card reveal" data-category="specialties">
+            <img src="../images/kitfo.jpg" alt="Kitfo" class="w-full h-48 object-cover rounded-xl">
+            <div class="p-4">
+              <h3 class="font-semibold">Kitfo</h3>
+              <p class="text-sm text-gray-300 mt-2">Freshly minced beef mixed with mitmita and seasoned butter.</p>
+              <div class="mt-3 text-[#FCD116] font-bold">$23.99</div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="faq" class="container mx-auto px-6 py-12 md:py-16" aria-labelledby="faq-heading">
+        <div class="grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
+          <div class="lg:sticky lg:top-8">
+            <img src="../images/logo.png" alt="Queen of Sheba" class="h-20 w-auto object-contain object-left" loading="lazy">
+            <p class="mt-6 text-sm font-semibold uppercase tracking-[0.24em] text-[#FCD116]">Helpful details</p>
+            <h2 id="faq-heading" class="mt-3 font-montserrat text-3xl font-extrabold leading-tight md:text-4xl">Frequently asked questions</h2>
+            <p class="mt-4 max-w-md leading-relaxed text-gray-300">Everything you need to know before joining us for an Ethiopian dining experience.</p>
+            <a href="contact.html" class="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#FCD116] hover:text-white">Still have a question? Contact us <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+
+          <div class="space-y-3">
+            <details class="faq-item" open>
+              <summary>Do I need a reservation?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Walk-ins are welcome, and reservations are especially helpful for larger groups or weekend dining. Please contact us ahead of time so we can prepare a warm welcome for your table.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Is Ethiopian food very spicy?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Ethiopian food is rich in aromatic spices, but heat varies by dish. Our team is happy to guide you toward mild options or help you choose dishes with more of a kick.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Do you have vegetarian or vegan options?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Yes. Ethiopian cuisine has many naturally plant-forward dishes, including lentils, split peas, greens, and vegetable stews served with injera. Ask us about vegan-friendly selections when you visit.</div>
+            </details>
+            <details class="faq-item">
+              <summary>What is injera?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Injera is a soft, tangy Ethiopian flatbread made from teff. It is served beneath the dishes and used to scoop and share each delicious bite.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Is Ethiopian food meant to be shared?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Absolutely. Many dishes are presented together on a large platter of injera, making the meal a communal and memorable experience. Individual dishes are also available.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Can you accommodate food allergies?<span class="faq-icon" aria-hidden="true">+</span></summary>
+              <div class="faq-answer">Please tell our team about any allergies or dietary needs before ordering. We will do our best to help you choose suitable dishes, though our kitchen handles common allergens.</div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-[#1E1E1E] mt-12 py-8">
+      <div class="container mx-auto px-6 text-gray-400 text-sm flex flex-col md:flex-row justify-between">
+        <div>
+          <strong>QUEEN OF SHEBA</strong>
+          <div class="mt-2">2308 N MacArthur Blvd, Oklahoma City, OK 73127</div>
+          <div class="mt-1">(405) 606-8616</div>
+        </div>
+        <div class="mt-4 md:mt-0">© Queen of Sheba — All rights reserved</div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.0.24/bundled/lenis.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

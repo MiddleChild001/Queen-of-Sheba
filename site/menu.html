@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="bg-[#121212] text-white">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu — Queen of Sheba</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page>
+  <header class="container mx-auto px-6 py-6 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3"><i class="fa-solid fa-crown text-[#FCD116]"></i> <span class="font-extrabold">QUEEN OF SHEBA</span></a>
+    <nav class="hidden md:flex gap-6 items-center">
+      <a href="index.html" class="nav-link">HOME</a>
+      <a href="menu.html" class="nav-link active">MENU</a>
+      <a href="about.html" class="nav-link">ABOUT</a>
+    </nav>
+  </header>
+
+  <main class="container mx-auto px-6 py-12">
+    <h1 class="text-3xl font-bold mb-6">OUR ETHIOPIAN MENU</h1>
+
+    <div class="mb-6 flex flex-wrap gap-3" id="category-pills">
+      <button class="pill active" data-filter="all">ALL</button>
+      <button class="pill" data-filter="salads">SALADS</button>
+      <button class="pill" data-filter="chicken-lamb">CHICKEN & LAMB</button>
+      <button class="pill" data-filter="specialties">SPECIALTIES</button>
+      <button class="pill" data-filter="beef">BEEF</button>
+      <button class="pill" data-filter="vegetarian">VEGETARIAN</button>
+      <button class="pill" data-filter="seafood">SEAFOOD</button>
+      <button class="pill" data-filter="appetizers">APPETIZERS</button>
+      <button class="pill" data-filter="desserts">DESSERTS</button>
+    </div>
+
+    <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- Cards will be rendered by JS -->
+    </div>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
