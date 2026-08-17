@@ -28,7 +28,7 @@ export default function SpecialtiesPage() {
 
       <div className="mt-8 grid gap-6 md:grid-cols-3">
         <div className="overflow-hidden bg-card">
-          <img src="/images/cew_cleanup.png" alt="Kitfo" className="h-60 w-full object-cover" />
+          <img src="/images/kitfo-gomen-platter.png" alt="Kitfo" className="h-60 w-full object-cover" />
           <div className="p-5">
             <h3 className="font-semibold text-white">Kitfo</h3>
             <p className="mt-2 text-sm text-gray-300">Fresh minced beef layered with butter and aromatic spice.</p>
@@ -36,7 +36,7 @@ export default function SpecialtiesPage() {
         </div>
 
         <div className="overflow-hidden bg-card">
-          <img src="/images/ags_cleanup.png" alt="Messob" className="h-60 w-full object-cover" />
+          <img src="/images/img11.jpg" alt="Messob" className="h-60 w-full object-cover" />
           <div className="p-5">
             <h3 className="font-semibold text-white">Messob</h3>
             <p className="mt-2 text-sm text-gray-300">A generous platter of meats, stews, and vegetarian accompaniments.</p>
@@ -44,7 +44,7 @@ export default function SpecialtiesPage() {
         </div>
 
         <div className="overflow-hidden bg-card">
-          <img src="/images/asedr_cleanup.png" alt="Vegetarian dishes" className="h-60 w-full object-cover" />
+          <img src="/images/img4.jpg" alt="Vegetarian dishes" className="h-60 w-full object-cover" />
           <div className="p-5">
             <h3 className="font-semibold text-white">Vegetarian Combination</h3>
             <p className="mt-2 text-sm text-gray-300">Seasonal vegetable dishes prepared with house-made spice blends.</p>

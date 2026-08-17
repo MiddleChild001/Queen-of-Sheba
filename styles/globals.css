@@ -22,6 +22,32 @@ body {
 .bg-card { background: var(--card); }
 .text-primary { color: var(--primary); }
 
+.hero-slide {
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 1.4s ease-in-out;
+}
+
+.hero-slide-active {
+  opacity: 0.56;
+  animation: hero-image-drift 7s ease-out both;
+}
+
+@keyframes hero-image-drift {
+  from { transform: scale(1.03) translate3d(0, 0, 0); }
+  to { transform: scale(1.1) translate3d(-0.8%, -0.45%, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-slide {
+    transition-duration: 0.01ms;
+  }
+
+  .hero-slide-active {
+    animation: none;
+  }
+}
+
 .font-montserrat {
   font-family: 'Montserrat', sans-serif;
 }

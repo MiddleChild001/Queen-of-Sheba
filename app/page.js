@@ -5,16 +5,16 @@ import { useEffect, useState } from 'react'
 import Newsletter from '../components/Newsletter'
 
 const galleryImages = [
-  'ade_cleanup.png',
-  'agdd_cleanup.png',
-  'ags_cleanup.png',
-  'asf_cleanup.png',
-  'asedr_cleanup.png',
-  'cew_cleanup.png',
-  'csg_cleanup.png',
-  'csss_cleanup.png',
-  'cxvbzn_cleanup.png',
-  'fjfdkj_cleanup.png',
+  'img11.jpg',
+  'img2.jpg',
+  'img9.jpg',
+  'img4.jpg',
+  'img1.jpg',
+  'img6.jpg',
+  'img7.jpg',
+  'img8.jpg',
+  'img10.jpg',
+  'img3.jpg',
   'samosa-trio.png',
   'samosa-pair.png',
   'samosa-plate.png',
@@ -25,6 +25,14 @@ const galleryImages = [
   'beet-salad.png',
   'caramel-cheesecake.png',
   'chocolate-cake.png',
+]
+
+const heroImages = [
+  { src: '/images/img11.jpg', alt: 'Queen of Sheba shared Ethiopian platter' },
+  { src: '/images/img2.jpg', alt: 'Ethiopian tibbs platter with injera' },
+  { src: '/images/img9.jpg', alt: 'Ethiopian chicken stew' },
+  { src: '/images/img4.jpg', alt: 'Ethiopian vegetarian combination platter' },
+  { src: '/images/img8.jpg', alt: 'Ethiopian meat tibbs with injera' },
 ]
 
 const faqs = [
@@ -73,6 +81,15 @@ export default function Home() {
   const [activeIndex, setActiveIndex] = useState(null)
   const [showAllGalleryImages, setShowAllGalleryImages] = useState(false)
   const [showAllReviews, setShowAllReviews] = useState(false)
+  const [heroSlide, setHeroSlide] = useState(0)
+
+  useEffect(() => {
+    const interval = window.setInterval(() => {
+      setHeroSlide((current) => (current + 1) % heroImages.length)
+    }, 7000)
+
+    return () => window.clearInterval(interval)
+  }, [])
 
   useEffect(() => {
     if (activeIndex === null) return
@@ -96,11 +113,17 @@ export default function Home() {
     <>
       <section className="relative overflow-hidden">
         <div className="relative h-[64vh] md:h-[76vh] bg-[#111111]">
-          <div
-            className="absolute inset-0 bg-cover bg-center opacity-25"
-            style={{ backgroundImage: "url('/images/ags_cleanup.png')" }}
-          />
-          <div className="absolute inset-0 bg-black/55" />
+          <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
+            {heroImages.map((image, index) => (
+              <div
+                key={image.src}
+                className={`hero-slide absolute inset-0 bg-cover bg-center ${heroSlide === index ? 'hero-slide-active' : ''}`}
+                style={{ backgroundImage: `url('${image.src}')` }}
+              />
+            ))}
+          </div>
+          <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/35" />
+          <div className="absolute inset-0 bg-black/20" />
           <div className="relative z-10 mx-auto flex h-full max-w-7xl flex-col justify-center px-6 py-10 md:px-10">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.35em] text-primary">
               Authentic Ethiopian Cuisine
@@ -118,6 +141,18 @@ export default function Home() {
               </Link>
             </div>
           </div>
+          <div className="absolute bottom-7 left-6 z-10 flex gap-2 md:left-10" aria-label="Food slideshow">
+            {heroImages.map((image, index) => (
+              <button
+                key={image.src}
+                type="button"
+                onClick={() => setHeroSlide(index)}
+                className={`h-1 rounded-full transition-all duration-500 ${heroSlide === index ? 'w-9 bg-primary' : 'w-4 bg-white/45 hover:bg-white/75'}`}
+                aria-label={`Show ${image.alt}`}
+                aria-current={heroSlide === index ? 'true' : undefined}
+              />
+            ))}
+          </div>
         </div>
       </section>
 
@@ -128,7 +163,7 @@ export default function Home() {
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
           <article className="overflow-hidden bg-card shadow-[0_18px_30px_rgba(0,0,0,0.35)]">
-            <img src="/images/ags_cleanup.png" alt="Messob" className="h-52 w-full object-cover" />
+            <img src="/images/img11.jpg" alt="Messob" className="h-52 w-full object-cover" />
             <div className="p-5">
               <h3 className="text-xl font-semibold">Queen Of Sheba Messob</h3>
               <p className="mt-2 text-sm text-gray-300">
@@ -138,7 +173,7 @@ export default function Home() {
           </article>
 
           <article className="overflow-hidden bg-card shadow-[0_18px_30px_rgba(0,0,0,0.35)]">
-            <img src="/images/csg_cleanup.png" alt="Vegetarian Combination" className="h-52 w-full object-cover" />
+            <img src="/images/img4.jpg" alt="Vegetarian Combination" className="h-52 w-full object-cover" />
             <div className="p-5">
               <h3 className="text-xl font-semibold">Vegetarian Combination</h3>
               <p className="mt-2 text-sm text-gray-300">
@@ -212,7 +247,7 @@ export default function Home() {
             </div>
 
             <div className="min-h-[300px] overflow-hidden rounded-2xl border border-white/10 bg-black shadow-[0_18px_36px_rgba(0,0,0,0.3)] lg:min-h-0 lg:h-full">
-              <img src="/images/ags_cleanup.png" alt="Queen of Sheba Ethiopian platter" className="h-full w-full object-cover" />
+              <img src="/images/img2.jpg" alt="Queen of Sheba Ethiopian platter" className="h-full w-full object-cover" />
             </div>
           </div>
 
